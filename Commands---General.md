@@ -12,6 +12,8 @@
 | `cd ~` | change directory to the home folder |
 | `cd /<ABSOLUTE_PATH>` | Change directory to an absolute location |
 | `chmod u+x <FILE>` | Make the selected file executable |
+| `top` | See all active processes and their CPU-usage |
+| `sudo kill <PID>` | Kill a process by PID (as found using `top`) |
 
 ## Git ##
 | command | description |
